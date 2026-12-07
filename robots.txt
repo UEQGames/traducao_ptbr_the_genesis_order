@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ueqgames.github.io/traducao_ptbr_the_genesis_order/sitemap.xml
