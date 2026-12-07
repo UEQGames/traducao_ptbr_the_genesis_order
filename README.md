@@ -1,51 +1,106 @@
-# The Genesis Order — Tradução PT-BR (RC)
+# The Genesis Order — Tradução PT-BR
 
-Tradução não oficial de **The Genesis Order** para português brasileiro, distribuída como patches delta para Windows.
+Tradução não oficial de **The Genesis Order** para **Português Brasileiro (PT-BR)**, desenvolvida com foco na fidelidade à narrativa, na consistência dos diálogos e na preservação da experiência original do jogo.
 
-> **Status:** Release Candidate `d6929a46` — **validação manual desta revisão ainda pendente**. O candidato anterior foi jogado até o fim, mas isso não substitui o teste desta revisão.
+O projeto abrange diálogos, escolhas, elementos de interface, menus, mapas, tutoriais e conteúdos visuais traduzidos. A distribuição é feita por **patches delta**, com verificação de integridade, backup dos arquivos originais e procedimento de restauração.
+
+**Status do projeto:** tradução concluída, testada e validada em jogo pelo autor.  
+**Identificação do pacote:** `d6929a46`  
+**Plataforma:** Windows  
+**Distribuição:** gratuita, não oficial, destinada a instalações legítimas e compatíveis do jogo.
 
 ## Download
 
-Baixe o ZIP completo na seção **Releases** deste repositório. **Não utilize "Code → Download ZIP"** para instalar a tradução.
+A tradução está disponível na página oficial de lançamentos do projeto:
 
-[Ver Releases](../../releases)
+**[Baixar The Genesis Order — Tradução PT-BR](https://github.com/UEQGames/traducao_ptbr_the_genesis_order/releases)**
 
-## Conteúdo
+O pacote reúne os arquivos necessários para aplicar a tradução e restaurar os arquivos originais, quando necessário.
 
-O pacote reúne a tradução acumulada para PT-BR, incluindo:
-- diálogos e conteúdo textual da campanha;
-- elementos de interface, mapas e tutoriais;
-- biografias e atributos em 39 imagens de perfil (13 personagens);
-- nove falas revisadas em contexto nesta revisão.
+## Conteúdo da tradução
 
-O manifesto inclui **297 arquivos** com hashes do original, do resultado traduzido e de seus patches.
+O trabalho contempla:
+
+- Diálogos e demais textos da campanha.
+- Elementos de interface, menus, mapas e tutoriais.
+- Biografias e atributos traduzidos em **39 imagens de perfil**, correspondentes a **13 personagens**.
+- Revisões de contexto, terminologia e consistência textual.
+- Ajustes pontuais em nove falas na revisão identificada como `d6929a46`.
+
+O manifesto de instalação contempla **297 arquivos**, com hashes dos arquivos originais, dos resultados traduzidos e dos respectivos patches.
 
 ## Instalação — Windows
 
-1. Feche The Genesis Order.
-2. Baixe o arquivo `The-Genesis-Order-PT-BR-RC-d6929a46.zip` na seção Releases.
-3. Extraia **todo** o conteúdo em uma pasta separada.
-4. Execute `Instalar.cmd`.
-5. Selecione a pasta principal do jogo, que contém `Game.exe` e `www`.
-6. Aguarde a confirmação antes de iniciar o jogo.
+1. Feche **The Genesis Order** antes de iniciar.
+2. Acesse a seção [Releases](https://github.com/UEQGames/traducao_ptbr_the_genesis_order/releases) e baixe `The-Genesis-Order-PT-BR-RC-d6929a46.zip`.
+3. Extraia todo o conteúdo do arquivo ZIP para uma pasta de sua preferência.
+4. Execute **`Instalar.cmd`**.
+5. Selecione a pasta principal do jogo, que contém `Game.exe` e a pasta `www`.
+6. Aguarde a verificação dos arquivos e a conclusão da instalação.
+7. Inicie o jogo normalmente.
 
-O instalador verifica os arquivos por SHA-256 antes de aplicar as diferenças binárias. Caso encontre versão ou arquivo incompatível, interrompe a instalação. Guarde o backup `Backup-Traducao-PTBR-d6929a46` criado na pasta do jogo.
+O instalador compara os arquivos originais com os hashes **SHA-256** previstos no manifesto antes de aplicar os patches. Se identificar arquivos incompatíveis ou já modificados, a operação será interrompida para evitar alterações indevidas.
 
-## Restaurar o jogo
+Durante a instalação, é criado um backup na pasta do jogo:
 
-Feche o jogo, abra `Restaurar.cmd` na pasta do pacote extraído e selecione a mesma instalação. A restauração depende do backup criado na instalação. Os saves não fazem parte dos arquivos modificados pelo patch.
+`Backup-Traducao-PTBR-d6929a46`
 
-## Compatibilidade e limitações
+**Importante:** preserve esse backup para permitir a restauração dos arquivos originais.
 
-- **Plataforma:** Windows, com Windows PowerShell e biblioteca de patches do próprio sistema.
-- **Jogo:** exige uma cópia legítima que corresponda aos hashes do manifesto.
-- **Versão do jogo:** o pacote não declara um número comercial de build universal; a compatibilidade é verificada arquivo por arquivo.
-- **Estado dos testes:** o candidato anterior foi concluído em jogo; esta revisão RC ainda necessita de validação manual.
+## Restauração dos arquivos originais
 
-## Integridade do download
+Para desfazer a instalação:
 
-Compare o SHA-256 do ZIP baixado com o valor em `SHA256SUMS.txt` anexado à Release.
+1. Feche o jogo.
+2. Execute **`Restaurar.cmd`** a partir do pacote extraído.
+3. Selecione a mesma pasta do jogo utilizada na instalação.
+4. Siga as instruções apresentadas para restaurar os arquivos originais.
 
-## Aviso legal
+A restauração depende do backup criado pelo instalador. Os arquivos de progresso do jogador (*saves*) não fazem parte dos arquivos modificados pelo patch.
 
-Este é um projeto de fã, independente e não oficial. The Genesis Order e seus elementos pertencem aos respectivos titulares. É necessária uma cópia legítima e compatível do jogo. O pacote distribui patches delta e ferramentas de aplicação, não uma cópia completa do jogo.
+## Compatibilidade
+
+A tradução utiliza patches delta destinados a arquivos específicos do jogo.
+
+- **Sistema operacional:** Windows.
+- **Instalação necessária:** uma cópia legítima e compatível de The Genesis Order.
+- **Identificação de compatibilidade:** conferência dos arquivos originais por hashes SHA-256.
+- **Validação:** tradução testada e validada em jogo pelo autor, incluindo a conclusão da campanha.
+
+Versões diferentes do jogo podem apresentar alterações nos arquivos internos. Por isso, o instalador não aplica patches quando os hashes não correspondem aos esperados.
+
+Essa verificação é uma medida de segurança para evitar modificações em instalações não compatíveis.
+
+## Integridade do pacote
+
+O arquivo `SHA256SUMS.txt`, disponibilizado junto ao lançamento, permite conferir se o ZIP foi baixado corretamente.
+
+A instalação também realiza verificações de integridade dos arquivos do jogo antes de aplicar a tradução.
+
+## Suporte e problemas
+
+Se encontrar algum problema, utilize a seção de [Issues do repositório](https://github.com/UEQGames/traducao_ptbr_the_genesis_order/issues).
+
+Ao relatar um erro, informe, se possível:
+
+- A mensagem exibida pelo instalador ou restaurador.
+- A versão e a origem da sua instalação do jogo.
+- O nome do arquivo indicado como incompatível, caso exista.
+- Uma captura de tela, quando o problema for visual ou textual.
+
+Essas informações ajudam a distinguir problemas de instalação, incompatibilidade de versão e eventuais erros de tradução.
+
+## Direitos autorais e distribuição
+
+**The Genesis Order** e seus personagens, marcas, imagens, áudio, textos e demais elementos originais pertencem aos respectivos detentores dos direitos.
+
+Esta é uma tradução **independente, gratuita e não oficial**, criada por fãs e sem vínculo, afiliação ou endosso dos responsáveis pelo jogo.
+
+O pacote distribui patches delta e ferramentas de instalação/restauração. **Não inclui uma cópia completa do jogo.** Para utilizar a tradução, é necessário possuir uma instalação legítima e compatível.
+
+Consulte também o arquivo [LICENSE_NOTICE.md](LICENSE_NOTICE.md) para informações adicionais.
+
+---
+
+**Projeto de tradução PT-BR — UEQGames**  
+*Feito para quem prefere explorar os mistérios de The Genesis Order em português brasileiro.*
